@@ -164,7 +164,7 @@ Writing about productionizing AI, solving edge cases, and moving beyond GenAI wr
 <br/>
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#20117](https://github.com/OpenHands/OpenHands/pull/20117) in [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands)
+1. 🎉 Merged PR [#7](https://github.com/Khuxhy/K.day/pull/7) in [Khuxhy/K.day](https://github.com/Khuxhy/K.day)
 <!--END_SECTION:activity-->
 
 </details>
